@@ -1,17 +1,13 @@
-# Week 2 Python Programs
+# Week 2 Python program
 
-This repository contains my Python exercises from Week 2.
+`random_program.py` is a number guessing game. It chooses a number from 1 to 20
+and asks for whole number guesses until the answer is correct. It reports whether
+each guess is too high or too low, then prints the number of attempts.
 
-## Programs
+Run from this directory:
 
-### program1.py
-Description: My first Python exercise.
+```sh
+python3 random_program.py
+```
 
-Run:
-python3 program1.py
-
-### program2.py
-Description: My second Python exercise.
-
-Run:
-python3 program2.py
+Input: whole numbers from 1 to 20. Output: hints and a final attempt count.
